@@ -22,10 +22,10 @@ public class Employee {
     public void dailyWage(){
         int hours= 0;
         switch (val) {
-            case 1: // full-time
+            case 1: // part-time
                 hours= partTimeHour ;
                 break;
-            case 2: // part-time
+            case 2: // full-time
                 hours= fullDayHour;
                 break;
             default:
