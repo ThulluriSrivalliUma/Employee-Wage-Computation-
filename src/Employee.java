@@ -4,6 +4,7 @@ public class Employee {
     int fullDayHour=8;
     int dailySalary=0;
     int partTimeHour=4;
+    int workingDayPerMonth=20;
     int val = (int)(Math.random() * 3);
     public void calculateAttendance(){
         if(val==0){
@@ -33,5 +34,17 @@ public class Employee {
         }
         dailySalary= wagePerHour*hours;
         System.out.println("Daily Pay: "+dailySalary);
+    }
+    public void calculateMonthlyWage() {
+        int totalWage=0;
+        int numberOfDays = (int)(Math.random() * 20); //number of days present in a month
+        System.out.println("No of days the employee is present in a month: "+numberOfDays);
+        if (val==0){
+            totalWage= numberOfDays *8*20;  //if val is 0 it is considered as the full time employee was on leave when the initial single day attendance was checked(assumption)
+        }
+        else {
+            totalWage = numberOfDays * dailySalary;
+        }
+        System.out.println("Totally monthly salary: "+totalWage);
     }
 }

@@ -4,5 +4,6 @@ public class Main {
         Employee e1=new Employee();
         e1.calculateAttendance();
         e1.dailyWage();
+        e1.calculateMonthlyWage();
     }
 }
