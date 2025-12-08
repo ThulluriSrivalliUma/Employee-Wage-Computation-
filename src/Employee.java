@@ -20,16 +20,18 @@ public class Employee {
         }
     }
     public void dailyWage(){
-        if(dailyattendance==1){
-            dailySalary= wagePerHour*partTimeHour;
-            System.out.println("Daily Salary for Part time Employee: "+dailySalary);
+        int hours= 0;
+        switch (val) {
+            case 1: // full-time
+                hours= partTimeHour ;
+                break;
+            case 2: // part-time
+                hours= fullDayHour;
+                break;
+            default:
+                hours= 0;// absent
         }
-        else if( dailyattendance==2){
-            dailySalary= wagePerHour*fullDayHour;
-            System.out.println("Daily Salary for Full time Employee: "+dailySalary);
-        }
-        else{
-            System.out.println("No Pay");
-        }
+        dailySalary= wagePerHour*hours;
+        System.out.println("Daily Pay: "+dailySalary);
     }
 }
