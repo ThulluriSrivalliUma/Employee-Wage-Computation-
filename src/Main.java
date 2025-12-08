@@ -3,5 +3,6 @@ public class Main {
         System.out.println("Welcome to Employee Wage Computation Program on Master Branch");
         Employee e1=new Employee();
         e1.calculateAttendance();
+        e1.dailyWage();
     }
 }
