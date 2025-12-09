@@ -1,12 +1,12 @@
 public class Employee {
-    int dailyattendance;
-    int wagePerHour= 20;
-    int fullDayHour=8;
-    int dailySalary=0;
-    int partTimeHour=4;
-    int maxHours=100;
-    int workingDayPerMonth=20;
-    int val = (int)(Math.random() * 3);
+    static int dailyattendance;
+    static int wagePerHour= 20;
+    static int fullDayHour=8;
+    static int dailySalary=0;
+    static int partTimeHour=4;
+    static int maxHours=100;
+    static int workingDayPerMonth=20;
+    static int val = (int)(Math.random() * 3);
     public void calculateAttendance(){
         if(val==0){
             dailyattendance= 0;
@@ -36,7 +36,7 @@ public class Employee {
         dailySalary= wagePerHour*hours;
         System.out.println("Daily Pay: "+dailySalary);
     }
-    public void calculateMonthlyWage() {
+    public static void calculateMonthlyWage() {
         int totalWage = 0;
         int totalHours = 0;
         int totalDays = 0;
